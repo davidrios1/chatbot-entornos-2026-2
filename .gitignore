@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.db
+*.db-journal
+historial.json
+usuarios.json

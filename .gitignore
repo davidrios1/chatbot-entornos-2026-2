@@ -8,3 +8,5 @@ __pycache__/
 *.db-journal
 historial.json
 usuarios.json
+.auth_secret
+imagenes/

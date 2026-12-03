@@ -352,3 +352,10 @@ def eliminar_conversacion(conversacion_id: int, session: SessionDep, usuario: Us
 
 # SELECT * Mensaje
 # WHERE conversacion_id = X
+
+# ---------- Frontend ----------
+# Sirve la carpeta static/ (index.html y styles.css) en la raíz "/".
+# Va al FINAL para no tapar los endpoints de la API definidos arriba.
+from fastapi.staticfiles import StaticFiles
+
+app.mount("/", StaticFiles(directory="static", html=True), name="static")
